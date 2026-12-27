@@ -83,10 +83,11 @@
           <h2 class="text-4xl font-bold text-white mb-12 tracking-tighter">PROJECTS</h2>
           
           <div class="grid gap-2">
-            <!-- Project Blurb 1 -->
-            <div class="group relative flex flex-col md:flex-row gap-8 items-stretch bg-gray-900/50 rounded-xl overflow-hidden border border-gray-800 hover:border-blue-500/50 transition-all duration-300 mb-8 md:h-[350px]">
+            <!-- Fury Drive -->
+            <div id="fury-drive-card" class="group relative flex flex-col md:flex-row gap-8 items-stretch bg-gray-900/50 rounded-xl overflow-hidden border border-gray-800 hover:border-blue-500/50 transition-all duration-300 mb-8 md:h-[350px]">
               <div class="w-full md:w-1/2 aspect-video md:h-full overflow-hidden">
-                <img src="public/image/RampantReload.png" alt="Project MadMax" class="w-full h-128 ml-16 object-cover transition-transform duration-500 group-hover:scale-105">
+                <!-- Swap in a Fury Drive image here -->
+                <img src="public/image/image-placeholder.png" alt="Fury Drive" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
               </div>
               <div class="w-full md:w-1/2 p-6 md:pr-12 flex flex-col justify-center">
                 <div class="flex items-center gap-2 mb-4">
@@ -94,19 +95,19 @@
                   <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs font-mono rounded-full border border-blue-500/20">C++</span>
                   <span class="px-3 py-1 bg-yellow-500/10 text-yellow-400 text-xs font-mono rounded-full border border-yellow-500/20">ECS</span>
                 </div>
-                <h3 class="text-2xl font-bold text-white mb-4 glitch-hover transition-colors duration-200">Project MadMax</h3>
+                <h3 class="text-2xl font-bold text-white mb-4 glitch-hover transition-colors duration-200">Fury Drive</h3>
                 <p class="text-gray-400 mb-6 leading-relaxed">
                   A high-octane survival shooter built with new tools in UE 5.7, the Mass Entity System (ECS). This allows us to create a epic scale battles while having the graphics style of Unreal.
                 </p>
                 <div class="flex gap-4">
-                  <button onclick="toggleDetails('rampant-reload')" class="btn-terminal text-blue-400 hover:text-blue-300 font-mono text-sm underline underline-offset-4 uppercase">Expand</button>
+                  <button onclick="toggleDetails('fury-drive')" class="btn-terminal text-blue-400 hover:text-blue-300 font-mono text-sm underline underline-offset-4 uppercase">Expand</button>
                   <a href="#" class="btn-terminal text-gray-400 hover:text-white font-mono text-sm underline underline-offset-4 uppercase">Live_Demo</a>
                 </div>
               </div>
             </div>
 
-            <!-- Project 1 Details (Hidden) -->
-            <div id="rampant-reload-details" class="hidden w-full bg-gray-900 rounded-xl p-8 border border-blue-500/30 mb-10 relative z-40">
+            <!-- Fury Drive Details (Hidden) -->
+            <div id="fury-drive-details" class="hidden w-full bg-gray-900 rounded-xl p-8 border border-blue-500/30 mb-10 relative z-40">
               <div class="flex flex-col gap-8">
                 <div class="w-full aspect-[1.618/1] bg-black rounded-lg overflow-hidden border border-gray-700">
 
@@ -160,8 +161,8 @@
               </div>
             </div>
 
-            <!-- Project Blurb 2 -->
-            <div class="group relative flex flex-col md:flex-row-reverse gap-8 items-stretch bg-gray-900/50 rounded-xl overflow-hidden border border-gray-800 hover:border-purple-500/50 transition-all duration-300 mb-8 md:h-[350px]">
+            <!-- Crimson Knight -->
+            <div id="crimson-knight-card" class="group relative flex flex-col md:flex-row-reverse gap-8 items-stretch bg-gray-900/50 rounded-xl overflow-hidden border border-gray-800 hover:border-purple-500/50 transition-all duration-300 mb-8 md:h-[350px]">
               <div class="w-full md:w-1/2 aspect-video md:h-full overflow-hidden">
                 <img src="public/image/CrimsonKnightDisk.png" alt="Crimson Knight" class="w-full h-128 object-cover transition-transform duration-500 group-hover:scale-105">
               </div>
@@ -177,13 +178,13 @@
                   Primary gameplay programmer, specializing in creating the frame work in conjunction with Unreals Gameplay Ability system for how abilites feel and function.
                 </p>
                 <div class="flex gap-4">
-                  <button onclick="toggleDetails('hex-maze')" class="btn-terminal text-purple-400 hover:text-purple-300 font-mono text-sm underline underline-offset-4 uppercase">Expand</button>
+                  <button onclick="toggleDetails('crimson-knight')" class="btn-terminal text-purple-400 hover:text-purple-300 font-mono text-sm underline underline-offset-4 uppercase">Expand</button>
                 </div>
               </div>
             </div>
 
-            <!-- Project 2 Details (Hidden) -->
-            <div id="hex-maze-details" class="hidden w-full bg-gray-900 rounded-xl p-8 border border-purple-500/30 mb-10 relative z-40">
+            <!-- Crimson Knight Details (Hidden) -->
+            <div id="crimson-knight-details" class="hidden w-full bg-gray-900 rounded-xl p-8 border border-purple-500/30 mb-10 relative z-40">
               <div class="flex flex-col gap-8">
                 <div class="w-full aspect-[1.618/1] bg-black rounded-lg overflow-hidden border border-gray-700">
                   <div class="w-full h-full flex items-center justify-center text-gray-500 font-mono">
@@ -221,15 +222,234 @@
                 <div class="grid md:grid-cols-3 gap-6">
                   <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
                     <span class="block text-gray-500 text-xs mb-2">THE_CHALLENGE</span>
-                    <p class="text-xs text-gray-400">When I was told we would be selecting a souls like game I was extastic, but I had no idea what that entailed. I was brand new to Unreal and it was on me to learn solid practices and tools.</p>
+                    <p class="text-xs text-gray-400">When I was that my team would be selecting a Souls-like game I was extastic, but I had no idea what that entailed. I was brand new to Unreal and it was on me to learn solid practices and tools.</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
                     <span class="block text-gray-500 text-xs mb-2">THE_SOLUTION</span>
-                    <p class="text-xs text-gray-400">Through trial and error I was able to learn the engine over the experience in this project. Using GAS to drive the statistics and payloads was a great choice, giving us robust options, such as ailments.</p>
+                    <p class="text-xs text-gray-400">Using debugging practices learned from my Engineering Track I was able to figure out how UE operated. This combined with software engineering patterns used in our engine, helped get this game shipped.</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
                     <span class="block text-gray-500 text-xs mb-2">KEY_LEARNINGS</span>
-                    <p class="text-xs text-gray-400">TBC...</p>
+                    <p class="text-xs text-gray-400">Learning how to operate Unreal Engine, and not only that, learning different software engineering patterns used by Epic. I learned many different systems during the time, such as GAS and Behavior Trees.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4D VR Haunted Experience -->
+            <div id="4d-vr-hauntedexperience-card" class="group relative flex flex-col md:flex-row gap-8 items-stretch bg-gray-900/50 rounded-xl overflow-hidden border border-gray-800 hover:border-blue-500/50 transition-all duration-300 mb-8 md:h-[350px]">
+              <div class="w-full md:w-1/2 aspect-video md:h-full overflow-hidden">
+                <!-- Swap in a 4D VR Haunted Experience image here -->
+                <img src="public/image/image-placeholder.png" alt="4D VR Haunted Experience" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              </div>
+              <div class="w-full md:w-1/2 p-6 md:pr-12 flex flex-col justify-center">
+                <div class="flex items-center gap-2 mb-4">
+                  <span class="px-3 py-1 bg-purple-500/10 text-purple-400 text-xs font-mono rounded-full border border-purple-500/20">VR</span>
+                  <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs font-mono rounded-full border border-blue-500/20">TAG</span>
+                  <span class="px-3 py-1 bg-green-500/10 text-green-400 text-xs font-mono rounded-full border border-green-500/20">TAG</span>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4 glitch-hover transition-colors duration-200">4D VR Haunted Experience</h3>
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+                <div class="flex gap-4">
+                  <button onclick="toggleDetails('4d-vr-hauntedexperience')" class="btn-terminal text-blue-400 hover:text-blue-300 font-mono text-sm underline underline-offset-4 uppercase">Expand</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4D VR Haunted Experience Details (Hidden) -->
+            <div id="4d-vr-hauntedexperience-details" class="hidden w-full bg-gray-900 rounded-xl p-8 border border-blue-500/30 mb-10 relative z-40">
+              <div class="flex flex-col gap-8">
+                <div class="w-full aspect-[1.618/1] bg-black rounded-lg overflow-hidden border border-gray-700">
+                  <!-- Swap in a larger 4D VR Haunted Experience image or video here -->
+                  <img src="public/image/image-placeholder.png" alt="4D VR Haunted Experience" class="w-full object-cover" style="height: 60vh;">
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                  <div>
+                    <h4 class="text-blue-400 font-mono text-sm mb-2">>> TECHNICAL_SPECS</h4>
+                    <div class="grid grid-cols-2 gap-4 text-sm text-gray-300">
+                      <div class="bg-black/40 p-3 rounded border border-gray-800">
+                        <span class="block text-gray-500 text-xs">ENGINE</span>
+                        Lorem ipsum
+                      </div>
+                      <div class="bg-black/40 p-3 rounded border border-gray-800">
+                        <span class="block text-gray-500 text-xs">GENRE</span>
+                        Dolor sit amet
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 class="text-blue-400 font-mono text-sm mb-2">>> CORE_FEATURES</h4>
+                    <ul class="list-disc list-inside text-sm text-gray-400 space-y-1">
+                      <li>Lorem ipsum dolor</li>
+                      <li>Consectetur adipiscing</li>
+                      <li>Sed do eiusmod</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-8">
+                <h4 class="text-blue-400 font-mono text-sm mb-4">>> PROJECT_OVERVIEW</h4>
+                <div class="grid md:grid-cols-3 gap-6">
+                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                    <span class="block text-gray-500 text-xs mb-2">THE_CHALLENGE</span>
+                    <p class="text-xs text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                    <span class="block text-gray-500 text-xs mb-2">THE_SOLUTION</span>
+                    <p class="text-xs text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                    <span class="block text-gray-500 text-xs mb-2">KEY_LEARNINGS</span>
+                    <p class="text-xs text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rampant Reload -->
+            <div id="rampant-reload-card" class="group relative flex flex-col md:flex-row-reverse gap-8 items-stretch bg-gray-900/50 rounded-xl overflow-hidden border border-gray-800 hover:border-purple-500/50 transition-all duration-300 mb-8 md:h-[350px]">
+              <div class="w-full md:w-1/2 aspect-video md:h-full overflow-hidden">
+                <img src="public/image/RampantReload.png" alt="Rampant Reload" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              </div>
+              <div class="w-full md:w-1/2 p-6 md:pl-12 flex flex-col justify-center">
+                <div class="flex items-center gap-2 mb-4">
+                  <span class="px-3 py-1 bg-purple-500/10 text-purple-400 text-xs font-mono rounded-full border border-purple-500/20">TAG</span>
+                  <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs font-mono rounded-full border border-blue-500/20">TAG</span>
+                  <span class="px-3 py-1 bg-green-500/10 text-green-400 text-xs font-mono rounded-full border border-green-500/20">TAG</span>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4 glitch-hover transition-colors duration-200">Rampant Reload</h3>
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+                <div class="flex gap-4">
+                  <button onclick="toggleDetails('rampant-reload')" class="btn-terminal text-purple-400 hover:text-purple-300 font-mono text-sm underline underline-offset-4 uppercase">Expand</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rampant Reload Details (Hidden) -->
+            <div id="rampant-reload-details" class="hidden w-full bg-gray-900 rounded-xl p-8 border border-purple-500/30 mb-10 relative z-40">
+              <div class="flex flex-col gap-8">
+                <div class="w-full aspect-[1.618/1] bg-black rounded-lg overflow-hidden border border-gray-700">
+                  <!-- Swap in a larger Rampant Reload image or video here -->
+                  <img src="public/image/image-placeholder.png" alt="Rampant Reload" class="w-full object-cover" style="height: 60vh;">
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                  <div>
+                    <h4 class="text-purple-400 font-mono text-sm mb-2">>> TECHNICAL_SPECS</h4>
+                    <div class="grid grid-cols-2 gap-4 text-sm text-gray-300">
+                      <div class="bg-black/40 p-3 rounded border border-gray-800">
+                        <span class="block text-gray-500 text-xs">ENGINE</span>
+                        Lorem ipsum
+                      </div>
+                      <div class="bg-black/40 p-3 rounded border border-gray-800">
+                        <span class="block text-gray-500 text-xs">GENRE</span>
+                        Dolor sit amet
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 class="text-purple-400 font-mono text-sm mb-2">>> CORE_FEATURES</h4>
+                    <ul class="list-disc list-inside text-sm text-gray-400 space-y-1">
+                      <li>Lorem ipsum dolor</li>
+                      <li>Consectetur adipiscing</li>
+                      <li>Sed do eiusmod</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-8">
+                <h4 class="text-purple-400 font-mono text-sm mb-4">>> PROJECT_OVERVIEW</h4>
+                <div class="grid md:grid-cols-3 gap-6">
+                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                    <span class="block text-gray-500 text-xs mb-2">THE_CHALLENGE</span>
+                    <p class="text-xs text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                    <span class="block text-gray-500 text-xs mb-2">THE_SOLUTION</span>
+                    <p class="text-xs text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                    <span class="block text-gray-500 text-xs mb-2">KEY_LEARNINGS</span>
+                    <p class="text-xs text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Blurb 3 -->
+            <div class="group relative flex flex-col md:flex-row-reverse gap-8 items-stretch bg-gray-900/50 rounded-xl overflow-hidden border border-gray-800 hover:border-purple-500/50 transition-all duration-300 mb-8 md:h-[350px]">
+
+              <div class="w-full md:w-1/2 p-6 md:pl-12 flex flex-col justify-center">
+                <div class="flex items-center gap-2 mb-4">
+                  <span class="px-3 py-1 bg-purple-500/10 text-purple-400 text-xs font-mono rounded-full border border-purple-500/20">UE 5.5</span>
+                  <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs font-mono rounded-full border border-blue-500/20">C++</span>
+                  <span class="px-3 py-1 bg-green-500/10 text-green-400 text-xs font-mono rounded-full border border-green-500/20">GAS</span>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4 glitch-hover transition-colors duration-200">Game Engine - Bloons Remake</h3>
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                  Our engine is built around a data-driven runtime type system using Scope and Datum. Game objects are represented as hierarchical tables (Scopes) containing named, typed data fields (Datums), which makes the engine easy to serialize, inspect, and configure from data. Bloons is a game built with our Engine.
+                </p>
+                <div class="flex gap-4">
+                  <button onclick="toggleDetails('hex-maze')" class="btn-terminal text-purple-400 hover:text-purple-300 font-mono text-sm underline underline-offset-4 uppercase">Expand</button>
+                </div>
+              </div>
+              <div class="w-full md:w-1/2 aspect-video md:h-full overflow-hidden">
+                <img src="public/image/FieaGameEngine.png" alt="Game Engine" class="w-full h-128 ml-16 object-cover transition-transform duration-500 group-hover:scale-105">
+              </div>
+            </div>
+
+            <!-- Project 3 Details (Hidden) -->
+            <div id="hex-maze-details" class="hidden w-full bg-gray-900 rounded-xl p-8 border border-purple-500/30 mb-10 relative z-40">
+              <div class="flex flex-col gap-8">
+                <div class="w-full aspect-[1.618/1] bg-black rounded-lg overflow-hidden border border-gray-700">
+                  <div class="w-full h-full flex items-center justify-center text-gray-500 font-mono">
+<!--                    <video class="pointer-events-none w-full h-full object-cover" autoplay muted loop playsinline>-->
+<!--                      <source src="public/videos/CrimsonKnight.mp4" type="video/mp4">-->
+<!--                    </video>-->
+                    <img src="public/image/image-placeholder.png" alt="Game Engine" class="w-full h-full object-cover">
+                  </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                  <div>
+                    <h4 class="text-purple-400 font-mono text-sm mb-2">>> TECHNICAL_SPECS</h4>
+                    <div class="grid grid-cols-2 gap-4 text-sm text-gray-300">
+                      <div class="bg-black/40 p-3 rounded border border-gray-800">
+                        <span class="block text-gray-500 text-xs">Engine</span>
+                        Unreal Engine 5.5
+                      </div>
+                      <div class="bg-black/40 p-3 rounded border border-gray-800">
+                        <span class="block text-gray-500 text-xs">Genre</span>
+                        Soul's like
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 class="text-purple-400 font-mono text-sm mb-2">>> CORE_FEATURES</h4>
+                    <ul class="list-disc list-inside text-sm text-gray-400 space-y-1">
+                      <li>Grandious Combat</li>
+                      <li>Theatrical Cutscenes</li>
+                      <li>A One-shot Narrative</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-8">
+                <h4 class="text-purple-400 font-mono text-sm mb-4">>> PROJECT_OVERVIEW</h4>
+                <div class="grid md:grid-cols-3 gap-6">
+                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                    <span class="block text-gray-500 text-xs mb-2">THE_CHALLENGE</span>
+                    <p class="text-xs text-gray-400">When I was that my team would be selecting a Souls-like game I was extastic, but I had no idea what that entailed. I was brand new to Unreal and it was on me to learn solid practices and tools.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                    <span class="block text-gray-500 text-xs mb-2">THE_SOLUTION</span>
+                    <p class="text-xs text-gray-400">Using debugging practices learned from my Engineering Track I was able to figure out how UE operated. This combined with software engineering patterns used in our engine, helped get this game shipped.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                    <span class="block text-gray-500 text-xs mb-2">KEY_LEARNINGS</span>
+                    <p class="text-xs text-gray-400">Learning how to operate Unreal Engine, and not only that, learning different software engineering patterns used by Epic. I learned many different systems during the time, such as GAS and Behavior Trees.</p>
                   </div>
                 </div>
               </div>
@@ -238,6 +458,13 @@
           </div>
         </div>
       </section>
+
+
+
+      </div>
+      </div>
+      </section>
+
       <!-- About Me Section -->
       <section id="about" class="relative z-30 bg-black py-24 px-4 border-t border-gray-900">
         <div class="max-w-4xl mx-auto">
@@ -306,7 +533,7 @@
 
     <script>
       const commandText = "cd Projects";
-      const projectList = ["Rampant_Reload", "Hexagonal_Maze", "OpenCV_Filter", "Doom_Portfolio", "About_Me"];
+      const projectList = ["Fury_Drive", "Crimson_Knight", "4D_VR_HauntedExperience", "Rampant_Reload", "About_Me"];
       const typingElement = document.getElementById('typing-text');
       const terminalOutput = document.getElementById('terminal-output');
       const terminalInput = document.getElementById('terminal-input');
@@ -336,12 +563,12 @@
         terminalOutput.appendChild(header);
 
         const projectDiv = document.createElement('div');
-        projectDiv.className = "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 md:gap-4 my-2 text-blue-300";
+        projectDiv.className = "grid grid-cols-1 gap-2 my-2 text-blue-300";
         
         projectList.forEach(project => {
           const span = document.createElement('span');
           span.textContent = "cd " + project;
-          span.className = "hover:underline cursor-pointer hover:text-white transition-colors p-1 md:p-0";
+          span.className = "hover:underline cursor-pointer hover:text-white transition-colors p-1 md:p-0 justify-self-start";
           span.onclick = () => navigateToProject(project);
           projectDiv.appendChild(span);
         });
@@ -351,19 +578,17 @@
         enableInteractivity();
       }
 
+      // "Fury_Drive" opens #fury-drive-details and scrolls to #fury-drive-card
       function navigateToProject(project) {
-        const targetId = project.toLowerCase() === 'about_me' ? 'about' : 'projects';
-        const target = document.getElementById(targetId);
-        if (target) {
-          target.scrollIntoView({ behavior: 'smooth' });
-          if (project.toLowerCase() !== 'about_me' && project !== 'Doom_Portfolio') {
-             const detailId = project.toLowerCase().replace(/_/g, '-');
-             const details = document.getElementById(detailId + '-details');
-             if (details && details.classList.contains('hidden')) {
-                toggleDetails(detailId);
-             }
-          }
+        const id = project.toLowerCase().replace(/_/g, '-');
+        if (id === 'about-me') {
+          document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
+          return;
         }
+        const details = document.getElementById(id + '-details');
+        if (details) details.classList.remove('hidden');
+        const target = document.getElementById(id + '-card') || document.getElementById('projects');
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
 
       function createNewPrompt() {
@@ -439,7 +664,7 @@
         } else if (cmd.toLowerCase() === 'dir' || cmd.toLowerCase() === 'ls' || cmd.toLowerCase() === 'get-childitem') {
 
            const resultDiv = document.createElement('div');
-           resultDiv.className = "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 my-2 text-blue-300 opacity-80";
+           resultDiv.className = "grid grid-cols-1 gap-2 my-2 text-blue-300 opacity-80";
            projectList.forEach(p => {
              const s = document.createElement('span');
              s.textContent = "cd " + p;
