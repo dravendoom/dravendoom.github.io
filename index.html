@@ -69,7 +69,7 @@
           </div>
         </section>
         <div class="pointer-events-none absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-black to-transparent z-20 flex items-end justify-center pb-8">
-          <div class="animate-bounce text-white/30">
+          <div class="animate-bounce text-white">
             <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
             </svg>
@@ -539,6 +539,8 @@
     <script>
       const commandText = "cd Projects";
       const projectList = ["Fury_Drive", "Crimson_Knight", "4D_VR_HauntedExperience", "Rampant_Reload", "About_Me"];
+      // Optional tags shown after a directory name in the terminal
+      const projectTags = { Fury_Drive: "<Current Endeavor>" };
       const typingElement = document.getElementById('typing-text');
       const terminalOutput = document.getElementById('terminal-output');
       const terminalInput = document.getElementById('terminal-input');
@@ -557,6 +559,16 @@
         }
       }
 
+      function setDirectoryLabel(el, project) {
+        el.textContent = "cd " + project;
+        if (projectTags[project]) {
+          const tag = document.createElement('span');
+          tag.className = "ml-3 text-green-400";
+          tag.textContent = projectTags[project];
+          el.appendChild(tag);
+        }
+      }
+
       function showProjects() {
         if (cursor) cursor.remove();
         
@@ -572,7 +584,7 @@
         
         projectList.forEach(project => {
           const span = document.createElement('span');
-          span.textContent = "cd " + project;
+          setDirectoryLabel(span, project);
           span.className = "hover:underline cursor-pointer hover:text-white transition-colors p-1 md:p-0 justify-self-start";
           span.onclick = () => navigateToProject(project);
           projectDiv.appendChild(span);
@@ -672,7 +684,7 @@
            resultDiv.className = "grid grid-cols-1 gap-2 my-2 text-blue-300 opacity-80";
            projectList.forEach(p => {
              const s = document.createElement('span');
-             s.textContent = "cd " + p;
+             setDirectoryLabel(s, p);
              resultDiv.appendChild(s);
            });
            terminalOutput.insertBefore(resultDiv, promptDiv);
