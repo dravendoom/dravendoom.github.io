@@ -26,7 +26,7 @@
     <main class="relative w-full">
       <!-- background video-->
       <div class="h-screen w-full relative grid place-items-center">
-        <video class="pointer-events-none fixed inset-0 h-full w-full object-cover" autoplay muted loop playsinline>
+        <video class="pointer-events-none fixed inset-0 h-full w-full object-cover" autoplay muted loop playsinline poster="public/image/CrimsonKnightStill.webp">
           <source src="public/videos/CrimsonKnight.mp4" type="video/mp4">
         </video>
         <!-- content on top-->
@@ -112,7 +112,7 @@
                 <div class="w-full aspect-[1.618/1] bg-black rounded-lg overflow-hidden border border-gray-700">
 
                   <div class="w-full h-full flex items-center justify-center text-gray-500 font-mono">
-                    <video class="pointer-events-none w-full h-full object-cover" autoplay muted loop playsinline>
+                    <video class="pointer-events-none w-full h-full object-cover" autoplay muted loop playsinline poster="public/image/FuryDriveGameplay.webp">
                       <source src="public/videos/FuryDriveGameplay.mp4" type="video/mp4">
                     </video>
                   </div>
@@ -120,7 +120,7 @@
 
                 <div>
                 <h4 class="text-blue-400 font-mono text-sm mb-2">>> ABOUT_THE_GAME</h4>
-                  <p class="text-gray-300 leading-relaxed">You are a lone traveler in a post-apocalyptic wasteland, hunted by hordes of undead, mutants and cultists. Drift across the desert, scavenge loot between fights, and turn your vehicle into a rolling arsenal strong enough to survive the next swarm.</p>
+                  <p class="text-gray-300 leading-relaxed">You're on your own in a wasteland full of undead, mutants and cultists, and they all want you dead. You drive around, drift, grab loot, and keep adding crazier weapons to your car until you can take on the whole horde.</p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8">
                   <div>
@@ -147,11 +147,11 @@
                   <div>
                     <h4 class="text-blue-400 font-mono text-sm mb-2">>> CORE_FEATURES</h4>
                     <ul class="list-disc list-inside text-sm text-gray-400 space-y-1">
-                      <li>Massive hordes that fill the screen</li>
-                      <li>Unique projectile behaviors that chain, pierce and boomerang</li>
-                      <li>Ailments that spread through packed enemies</li>
-                      <li>Build depth through heavy weapon modification</li>
-                      <li>Drifting and looting between fights</li>
+                      <li>Massive hordes</li>
+                      <li>Projectiles that chain, pierce and come back to you</li>
+                      <li>Poison, bleed and ignite builds</li>
+                      <li>Tons of ways to mod your weapons</li>
+                      <li>Drifting around for loot</li>
                     </ul>
                   </div>
                 </div>
@@ -162,17 +162,17 @@
                   <div>
                     <video class="w-full rounded-lg border border-gray-700" controls muted loop playsinline preload="none" poster="public/image/FuryDriveSwarm.webp" src="public/videos/FuryDriveSwarm.mp4"></video>
                     <span class="block text-gray-500 text-xs mt-2">THE_SWARM</span>
-                    <p class="text-xs text-gray-400">Hordes closing in from every side.</p>
+                    <p class="text-xs text-gray-400">What it looks like when the horde shows up.</p>
                   </div>
                   <div>
                     <video class="w-full rounded-lg border border-gray-700" controls muted loop playsinline preload="none" poster="public/image/FuryDriveWeapons.webp" src="public/videos/FuryDriveWeapons.mp4"></video>
                     <span class="block text-gray-500 text-xs mt-2">WEAPON_MODS</span>
-                    <p class="text-xs text-gray-400">From single shots to a wall of projectiles, one upgrade at a time.</p>
+                    <p class="text-xs text-gray-400">Starts with single shots, then gets out of hand.</p>
                   </div>
                   <div>
                     <video class="w-full rounded-lg border border-gray-700" controls muted loop playsinline preload="none" poster="public/image/FuryDriveDriving.webp" src="public/videos/FuryDriveDriving.mp4"></video>
                     <span class="block text-gray-500 text-xs mt-2">DRIFT_AND_LOOT</span>
-                    <p class="text-xs text-gray-400">Drifting, smashing and scavenging across the wasteland.</p>
+                    <p class="text-xs text-gray-400">Drifting around, then smashing everything with the excavator.</p>
                   </div>
                 </div>
               </div>
@@ -205,27 +205,27 @@
                 <div class="grid md:grid-cols-3 gap-6">
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">MASS_ENTITY_SYSTEM</span>
-                    <p class="text-xs text-gray-400">Enemies, projectiles and pickups are lightweight entities rather than full Unreal actors. Processors work through them in chunks, which is what makes this scale possible.</p>
+                    <p class="text-xs text-gray-400">Our enemies, projectiles and pickups aren't full Unreal actors, they're entities. Our processors go through them in chunks, and that's how we get this many on screen.</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">COLLISION</span>
-                    <p class="text-xs text-gray-400">A spatial hash quickly finds what is close enough to matter. Only those candidates get a precise hit test, which also handles chaining, piercing and boomeranging shots.</p>
+                    <p class="text-xs text-gray-400">Checking every projectile against every enemy would be way too slow. So we use a spatial hash to find what's close, then only do the real hit check on those. Chain, pierce and boomerang get handled there too.</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">CROWD_MOVEMENT</span>
-                    <p class="text-xs text-gray-400">Each enemy steers away from its neighbors while chasing the player, so a horde flows around itself instead of collapsing into one pile.</p>
+                    <p class="text-xs text-gray-400">Every enemy is chasing you, but they also steer away from each other. Without that they would all just stack up in one spot.</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">WEAPON_STATS</span>
-                    <p class="text-xs text-gray-400">Every stat follows one formula: (Base + Added) x (1 + Increased) x More. Upgrades stack in predictable ways, and deep builds stay possible to balance.</p>
+                    <p class="text-xs text-gray-400">Every weapon stat uses the same formula: (Base + Added) x (1 + Increased) x More. If you've played an ARPG this will look familiar. It lets builds get crazy while we can still balance them.</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">AILMENTS</span>
-                    <p class="text-xs text-gray-400">Poison, bleed and ignite stack on each enemy and tick over time, and a well-built weapon can spread them through a tightly packed crowd.</p>
+                    <p class="text-xs text-gray-400">Poison, bleed and ignite stack on enemies and tick over time. With the right weapon you can spread them through a whole pack.</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">VEHICLE_AUDIO</span>
-                    <p class="text-xs text-gray-400">Suspension sound is driven through FMOD by how hard each wheel is working, so rocks, landings and rough ground all sound different.</p>
+                    <p class="text-xs text-gray-400">We use FMOD for our audio. The suspension sound comes from how hard each wheel is actually working, so hitting a rock sounds different than landing a jump.</p>
                   </div>
                 </div>
                 <p class="text-xs text-gray-500 font-mono mt-4">EACH_FRAME: Movement &rarr; Collision &rarr; Damage &rarr; Effects &rarr; Animation &rarr; Visuals</p>
@@ -251,7 +251,7 @@
               <div class="mt-8">
                 <h4 class="text-blue-400 font-mono text-sm mb-4">>> STUDIO</h4>
                 <div class="bg-black/40 p-4 rounded border border-gray-800">
-                  <p class="text-sm text-gray-400 leading-relaxed">Fury Drive is being developed by Flying Anvil Studios, a small independent studio led by two primary developers, Draven Doom and Julian, with additional support from contract contributors.</p>
+                  <p class="text-sm text-gray-400 leading-relaxed">Fury Drive is made by Flying Anvil Studios. We're a small indie studio with two main developers, me and Julian, and we bring in contractors when we need extra help.</p>
                 </div>
               </div>
             </div>
@@ -269,8 +269,8 @@
                 </div>
                 <h3 class="text-2xl font-bold text-white mb-4 glitch-hover transition-colors duration-200">Crimson Knight</h3>
                 <p class="text-gray-400 mb-6 leading-relaxed">
-                  A dark-souls like combat experience with three distinst boss fights with unique mechanics.
-                  Primary gameplay programmer, specializing in creating the frame work in conjunction with Unreals Gameplay Ability system for how abilites feel and function.
+                  A dark-souls like combat experience with three distinct boss fights with unique mechanics.
+                  Primary gameplay programmer, specializing in creating the framework in conjunction with Unreal's Gameplay Ability System for how abilities feel and function.
                 </p>
                 <div class="flex gap-4">
                   <button onclick="toggleDetails('crimson-knight')" class="btn-terminal text-purple-400 hover:text-purple-300 font-mono text-sm underline underline-offset-4 uppercase">Expand</button>
@@ -283,7 +283,7 @@
               <div class="flex flex-col gap-8">
                 <div class="w-full aspect-[1.618/1] bg-black rounded-lg overflow-hidden border border-gray-700">
                   <div class="w-full h-full flex items-center justify-center text-gray-500 font-mono">
-                    <video class="pointer-events-none w-full h-full object-cover" autoplay muted loop playsinline>
+                    <video class="pointer-events-none w-full h-full object-cover" autoplay muted loop playsinline poster="public/image/CrimsonKnightStill.webp">
                       <source src="public/videos/CrimsonKnight.mp4" type="video/mp4">
                     </video>
                   </div>
@@ -305,7 +305,7 @@
                   <div>
                     <h4 class="text-purple-400 font-mono text-sm mb-2">>> CORE_FEATURES</h4>
                     <ul class="list-disc list-inside text-sm text-gray-400 space-y-1">
-                      <li>Grandious Combat</li>
+                      <li>Grandiose Combat</li>
                       <li>Theatrical Cutscenes</li>
                       <li>A One-shot Narrative</li>
                     </ul>
@@ -315,15 +315,15 @@
               <div class="mt-8">
                 <h4 class="text-purple-400 font-mono text-sm mb-4">>> PROJECT_OVERVIEW</h4>
                 <div class="grid md:grid-cols-3 gap-6">
-                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">THE_CHALLENGE</span>
-                    <p class="text-xs text-gray-400">When I was that my team would be selecting a Souls-like game I was extastic, but I had no idea what that entailed. I was brand new to Unreal and it was on me to learn solid practices and tools.</p>
+                    <p class="text-xs text-gray-400">When I heard that my team would be selecting a Souls-like game I was ecstatic, but I had no idea what that entailed. I was brand new to Unreal and it was on me to learn solid practices and tools.</p>
                   </div>
-                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">THE_SOLUTION</span>
                     <p class="text-xs text-gray-400">Using debugging practices learned from my Engineering Track I was able to figure out how UE operated. This combined with software engineering patterns used in our engine, helped get this game shipped.</p>
                   </div>
-                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">KEY_LEARNINGS</span>
                     <p class="text-xs text-gray-400">Learning how to operate Unreal Engine, and not only that, learning different software engineering patterns used by Epic. I learned many different systems during the time, such as GAS and Behavior Trees.</p>
                   </div>
@@ -344,7 +344,7 @@
                 </div>
                 <h3 class="text-2xl font-bold text-white mb-4 glitch-hover transition-colors duration-200">FIEA Funhouse: 4D VR Haunted Experience</h3>
                 <p class="text-gray-400 mb-6 leading-relaxed">
-                  A haunted house you feel as well as see. Guests physically walk through a VR horror attraction while a rumble vest, real props and a live actor bring the scares into the room. I worked on the redirected walking.
+                  A 4D VR haunted house where you feel everything, not just see it. You actually walk through it wearing a rumble vest, with real props and a live actor in there with you. I worked on the redirected walking.
                 </p>
                 <div class="flex gap-4">
                   <button onclick="toggleDetails('4d-vr-hauntedexperience')" class="btn-terminal text-blue-400 hover:text-blue-300 font-mono text-sm underline underline-offset-4 uppercase">Expand</button>
@@ -381,9 +381,9 @@
                   <div>
                     <h4 class="text-blue-400 font-mono text-sm mb-2">>> CORE_FEATURES</h4>
                     <ul class="list-disc list-inside text-sm text-gray-400 space-y-1">
-                      <li>Real walking instead of joystick movement</li>
-                      <li>Physical props tracked live in VR</li>
-                      <li>A motion-captured actor as the creature</li>
+                      <li>You really walk, no joystick</li>
+                      <li>Real props that are tracked in VR</li>
+                      <li>A live actor in mocap plays the creature</li>
                       <li>Rumble vest and noise-cancelling headphones</li>
                     </ul>
                   </div>
@@ -394,15 +394,15 @@
                 <div class="grid md:grid-cols-3 gap-6">
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">THE_CHALLENGE</span>
-                    <p class="text-xs text-gray-400">The haunted house has several areas, but guests only have one motion capture stage to walk on. They had to keep moving forward in VR without ever reaching a real wall.</p>
+                    <p class="text-xs text-gray-400">The haunted house has multiple areas, but we only had one mocap stage to walk on. So the problem was, how do we keep someone walking forward in VR without them hitting a real wall?</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">THE_SOLUTION</span>
-                    <p class="text-xs text-gray-400">Redirected walking. As a guest walks, the virtual world turns slightly around them, and they correct their path without noticing. They feel like they are walking straight while we steer them back into the space.</p>
+                    <p class="text-xs text-gray-400">Redirected walking. While you walk we slowly rotate the world around you, and you correct for it without noticing. You think you're walking straight, but we're actually turning you back into the room.</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">KEY_LEARNINGS</span>
-                    <p class="text-xs text-gray-400">You can't tune this from a desk. A joystick doesn't behave like a body, so rotation that felt wrong on a stick only made sense once someone was really walking. Too much is obvious, and a steady frame rate matters.</p>
+                    <p class="text-xs text-gray-400">You have to be physically moving to test this, which is kinda impossible at a desk. I tried it with a joystick first and it was very janky. If the rotation is too aggressive you notice it right away, and low fps makes it worse.</p>
                   </div>
                 </div>
               </div>
@@ -421,7 +421,7 @@
                 </div>
                 <h3 class="text-2xl font-bold text-white mb-4 glitch-hover transition-colors duration-200">Rampant Reload</h3>
                 <p class="text-gray-400 mb-6 leading-relaxed">
-                  A fast-paced mobile arcade shooter where speed is score: small clips, quick reloads and a dash from cover to cover. I programmed gameplay mechanics as part of 8D Productions, my first major game project with a multi-person team.
+                  A mobile arcade shooter where the faster you empty your clip and reload, the more points you get. I worked on the gameplay mechanics with 8D Productions. This was my first major game project, and my first with a multi-person studio.
                 </p>
                 <div class="flex gap-4">
                   <button onclick="toggleDetails('rampant-reload')" class="btn-terminal text-purple-400 hover:text-purple-300 font-mono text-sm underline underline-offset-4 uppercase">Expand</button>
@@ -455,8 +455,8 @@
                     <h4 class="text-purple-400 font-mono text-sm mb-2">>> CORE_FEATURES</h4>
                     <ul class="list-disc list-inside text-sm text-gray-400 space-y-1">
                       <li>Flick the phone to reload</li>
-                      <li>Fast clips and reloads earn more points</li>
-                      <li>Cover-to-cover movement through each zone</li>
+                      <li>Shoot and reload fast for more points</li>
+                      <li>Move from cover to cover like the old arcade shooters</li>
                       <li>Special ammo that freezes or ricochets</li>
                     </ul>
                   </div>
@@ -467,15 +467,15 @@
                 <div class="grid md:grid-cols-3 gap-6">
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">THE_CHALLENGE</span>
-                    <p class="text-xs text-gray-400">Getting a shooter to feel right on a phone. Aiming, firing and reloading all had to work without a mouse or controller, and I had to learn Android and iOS development along the way.</p>
+                    <p class="text-xs text-gray-400">The hardest thing was getting the controls to work on a phone. I had to learn how to develop for Android and iOS, then map all the aiming and reloading to it.</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">THE_SOLUTION</span>
-                    <p class="text-xs text-gray-400">I mapped the aiming and reloading to the phone, then experimented with its motion as an input. A fast flick to the left reloads the gun. I also worked on how the guns fire, some of the game rules, and moving between cover.</p>
+                    <p class="text-xs text-gray-400">We used the movement of the phone itself. If you rotate it fast to the left, it reloads the gun. We experimented with a bunch of fun mechanics like that. I also worked on how the guns fire, some of the rules, and how you move to the next cover.</p>
                   </div>
                   <div class="bg-black/40 p-4 rounded border border-gray-800">
                     <span class="block text-gray-500 text-xs mb-2">KEY_LEARNINGS</span>
-                    <p class="text-xs text-gray-400">Rampant Reload was never released, but it is where I learned the core fundamentals of game programming, from ray traces to how a game's systems fit together, before starting my master's in game development.</p>
+                    <p class="text-xs text-gray-400">The game never released, but it taught me the basics of game programming, like ray traces and how games actually work. This was all before my game development master's.</p>
                   </div>
                 </div>
               </div>
@@ -586,16 +586,16 @@
               <div class="relative">
                 <div class="absolute -left-4 top-0 bottom-0 w-[2px] bg-blue-500/30"></div>
                 <p class="text-xl text-gray-300 leading-relaxed font-light italic">
-                  "Pushing the boundaries of interactive experiences through low-level optimization and creative engineering."
+                  "I like making game systems that go deep but still feel balanced."
                 </p>
               </div>
               
               <div class="space-y-6 text-gray-400 leading-relaxed">
                 <p>
-                  I am a specialized software engineer with a deep passion for game engine architecture, procedural generation, and high-performance computing. My journey began with a fascination for how virtual worlds are constructed from the metal up, leading me to master C++, OpenGL, and complex algorithmic design.
+                  I got my master's in interactive entertainment from the Florida Interactive Entertainment Academy at UCF, on the game programming track. While I was there I built my own game engine from the ground up and worked with other students to make games using our engines! I was also heavily involved in Unreal Engine 5 projects, acting as a bridge between programmers and designers. I was our C++ gameplay programmer, working with Unreal's Gameplay Ability System.
                 </p>
                 <p>
-                  Whether it's optimizing particle systems for survival shooters or implementing spatial partitioning for real-time simulations, I thrive in environments where performance and precision are paramount. I believe that the best software isn't just functional—it's an elegant solution to a difficult problem.
+                  Before that I got my bachelor's in computer science from the University of North Florida, where I got comfortable with algorithms and the core fundamentals of computers. Right now most of my time goes into Fury Drive.
                 </p>
               </div>
             </div>
@@ -622,7 +622,7 @@
               <div class="bg-blue-500/5 p-6 rounded-xl border border-blue-500/20">
                 <h4 class="text-blue-400 font-mono text-xs uppercase tracking-widest mb-2">Connect</h4>
                 <div class="space-y-2">
-                   <p class="text-xs text-gray-500 mb-4">Currently available for collaboration on ambitious projects.</p>
+                   <p class="text-xs text-gray-500 mb-4">Want to work on something together? Reach out.</p>
                    <a href="mailto:dravendoom@gmail.com" class="btn-terminal block text-center text-blue-400 border border-blue-500/30 py-2 rounded hover:bg-blue-500/10 transition-all uppercase text-xs tracking-widest">
                      Initiate_Contact
                    </a>
