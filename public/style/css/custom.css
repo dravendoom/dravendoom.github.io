@@ -116,3 +116,49 @@
 .-mt-128 {
     margin-top: -24rem;
 }
+
+/* Project cards: when expanded, the details panel joins onto its card.
+   toggleDetails()/setDetailsOpen() in index.html adds .is-open to the card. */
+[id$="-card"].is-open {
+    transition: none; /* join straight away instead of sliding */
+    margin-bottom: 0;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-color: #4a5568;
+    border-bottom: 0;
+    background-color: #1a202c;
+}
+[id$="-card"].is-open + [id$="-details"] {
+    margin-top: -0.5rem; /* closes the grid gap */
+    border-color: #4a5568;
+    border-top: 1px dashed #4a5568;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+/* Current main project */
+.featured-card,
+.featured-card.is-open,
+.featured-card.is-open + [id$="-details"] {
+    border-color: #4299e1;
+}
+.featured-card:not(.is-open) {
+    box-shadow: 0 0 24px rgba(66, 153, 225, 0.25);
+}
+.featured-card.is-open + [id$="-details"] {
+    border-top-color: #4a5568;
+}
+
+/* Empty slot for a clip that isn't ready yet */
+.clip-slot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 11rem;
+    border: 1px dashed #4a5568;
+    border-radius: 0.5rem;
+    background: rgba(0, 0, 0, 0.35);
+    color: #718096;
+    font-family: monospace;
+    font-size: 0.75rem;
+}

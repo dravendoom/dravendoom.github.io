@@ -84,7 +84,7 @@
           
           <div class="grid gap-2">
             <!-- Fury Drive -->
-            <div id="fury-drive-card" class="group relative flex flex-col md:flex-row gap-8 items-stretch bg-gray-900/50 rounded-xl overflow-hidden border border-gray-800 hover:border-blue-500/50 transition-all duration-300 mb-8 md:h-[350px]">
+            <div id="fury-drive-card" class="featured-card group relative flex flex-col md:flex-row gap-8 items-stretch bg-gray-900/50 rounded-xl overflow-hidden border border-gray-800 hover:border-blue-500/50 transition-all duration-300 mb-8 md:h-[350px]">
               <div class="w-full md:w-1/2 aspect-video md:h-full overflow-hidden">
                 <!-- Swap in a Fury Drive image here -->
                 <img src="public/image/image-placeholder.png" alt="Fury Drive" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
@@ -97,7 +97,7 @@
                 </div>
                 <h3 class="text-2xl font-bold text-white mb-4 glitch-hover transition-colors duration-200">Fury Drive</h3>
                 <p class="text-gray-400 mb-6 leading-relaxed">
-                  A high-octane survival shooter built with new tools in UE 5.7, the Mass Entity System (ECS). This allows us to create a epic scale battles while having the graphics style of Unreal.
+                  A high-octane survival shooter built with new tools in UE 5.7, the Mass Entity System (ECS). This allows us to create epic scale battles while having the graphics style of Unreal.
                 </p>
                 <p class="text-gray-500 font-mono text-xs mb-6">In development at Flying Anvil Studios</p>
                 <div class="flex gap-4">
@@ -119,6 +119,10 @@
                   </div>
                 </div>
 
+                <div>
+                <h4 class="text-blue-400 font-mono text-sm mb-2">>> ABOUT_THE_GAME</h4>
+                  <p class="text-gray-300 leading-relaxed">You are a lone traveler in a post-apocalyptic wasteland, hunted by hordes of undead, mutants and cultists. Drift across the desert, scavenge loot between fights, and turn your vehicle into a rolling arsenal strong enough to survive the next swarm.</p>
+                </div>
                 <div class="grid md:grid-cols-2 gap-8">
                   <div>
                     <h4 class="text-blue-400 font-mono text-sm mb-2">>> TECHNICAL_SPECS</h4>
@@ -131,15 +135,112 @@
                         <span class="block text-gray-500 text-xs">GENRE</span>
                         Vampire-survivor like
                       </div>
+                      <div class="bg-black/40 p-3 rounded border border-gray-800">
+                        <span class="block text-gray-500 text-xs">PLATFORM</span>
+                        Windows, on Steam
+                      </div>
+                      <div class="bg-black/40 p-3 rounded border border-gray-800">
+                        <span class="block text-gray-500 text-xs">RELEASE</span>
+                        Planned for 2027
+                      </div>
                     </div>
                   </div>
                   <div>
                     <h4 class="text-blue-400 font-mono text-sm mb-2">>> CORE_FEATURES</h4>
                     <ul class="list-disc list-inside text-sm text-gray-400 space-y-1">
-                      <li>Massive Hordes</li>
-                      <li>Unique Projectile Behaviors</li>
-                      <li>Build Depth</li>
+                      <li>Massive hordes that fill the screen</li>
+                      <li>Unique projectile behaviors that chain, pierce and boomerang</li>
+                      <li>Ailments that spread through packed enemies</li>
+                      <li>Build depth through heavy weapon modification</li>
+                      <li>Drifting and looting between fights</li>
                     </ul>
+                  </div>
+                </div>
+              </div>
+              <!-- To add a clip, replace a clip-slot div with:
+                   <video class="w-full rounded-lg border border-gray-700" controls muted playsinline src="public/videos/NAME.mp4"></video> -->
+              <div class="mt-8">
+                <h4 class="text-blue-400 font-mono text-sm mb-4">>> GAMEPLAY_CLIPS</h4>
+                <div class="grid md:grid-cols-3 gap-6">
+                  <div>
+                    <div class="clip-slot">CLIP COMING SOON</div>
+                    <span class="block text-gray-500 text-xs mt-2">THE_SWARM</span>
+                    <p class="text-xs text-gray-400">Hundreds of enemies closing in at once.</p>
+                  </div>
+                  <div>
+                    <div class="clip-slot">CLIP COMING SOON</div>
+                    <span class="block text-gray-500 text-xs mt-2">WEAPON_MODS</span>
+                    <p class="text-xs text-gray-400">One weapon, before and after modification.</p>
+                  </div>
+                  <div>
+                    <div class="clip-slot">CLIP COMING SOON</div>
+                    <span class="block text-gray-500 text-xs mt-2">DRIFT_AND_LOOT</span>
+                    <p class="text-xs text-gray-400">Driving, drifting and scavenging between fights.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-8">
+                <h4 class="text-blue-400 font-mono text-sm mb-4">>> PROJECT_OVERVIEW</h4>
+                <div class="grid md:grid-cols-3 gap-6">
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">THE_CHALLENGE</span>
+                    <p class="text-xs text-gray-400">There are many challenges that this project faces. Firstly, we are shooting for around 500 enemies spawned with high fidelity graphics rendering. Secondly, we want lots of projectiles... I mean lots, thousands.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">THE_SOLUTION</span>
+                    <p class="text-xs text-gray-400">Use an ECS framework recently provided by UE5.7, we made our own processors that operate on entities in chunks for movement, avoidance, visual instancing, updating animation states and much more.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">KEY_LEARNINGS</span>
+                    <p class="text-xs text-gray-400">Better design principles for designing systems, also writing maintainable readable code has improved drastically, and mostly, a lot about optimization, making each processor hotloop efficient. </p>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-8">
+                <h4 class="text-blue-400 font-mono text-sm mb-4">>> UNDER_THE_HOOD</h4>
+                <div class="grid md:grid-cols-3 gap-6">
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">MASS_ENTITY_SYSTEM</span>
+                    <p class="text-xs text-gray-400">Enemies, projectiles and pickups are lightweight entities rather than full Unreal actors. Processors work through them in chunks, which is what makes this scale possible.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">COLLISION</span>
+                    <p class="text-xs text-gray-400">A spatial hash quickly finds what is close enough to matter. Only those candidates get a precise hit test, which also handles chaining, piercing and boomeranging shots.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">CROWD_MOVEMENT</span>
+                    <p class="text-xs text-gray-400">Each enemy steers away from its neighbors while chasing the player, so a horde flows around itself instead of collapsing into one pile.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">WEAPON_STATS</span>
+                    <p class="text-xs text-gray-400">Every stat follows one formula: (Base + Added) x (1 + Increased) x More. Upgrades stack in predictable ways, and deep builds stay possible to balance.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">AILMENTS</span>
+                    <p class="text-xs text-gray-400">Poison, bleed and ignite stack on each enemy and tick over time, and a well-built weapon can spread them through a tightly packed crowd.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">VEHICLE_AUDIO</span>
+                    <p class="text-xs text-gray-400">Suspension sound is driven through FMOD by how hard each wheel is working, so rocks, landings and rough ground all sound different.</p>
+                  </div>
+                </div>
+                <p class="text-xs text-gray-500 font-mono mt-4">EACH_FRAME: Movement &rarr; Collision &rarr; Damage &rarr; Effects &rarr; Animation &rarr; Visuals</p>
+              </div>
+              <!-- Placeholder: replace with real dev log entries, newest first -->
+              <div class="mt-8">
+                <h4 class="text-blue-400 font-mono text-sm mb-4">>> DEV_LOG</h4>
+                <div class="grid md:grid-cols-3 gap-6">
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">ENTRY_03</span>
+                    <p class="text-xs text-gray-400">Dev log entry coming soon.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">ENTRY_02</span>
+                    <p class="text-xs text-gray-400">Dev log entry coming soon.</p>
+                  </div>
+                  <div class="bg-black/40 p-4 rounded border border-gray-800">
+                    <span class="block text-gray-500 text-xs mb-2">ENTRY_01</span>
+                    <p class="text-xs text-gray-400">Dev log entry coming soon.</p>
                   </div>
                 </div>
               </div>
@@ -147,23 +248,6 @@
                 <h4 class="text-blue-400 font-mono text-sm mb-4">>> STUDIO</h4>
                 <div class="bg-black/40 p-4 rounded border border-gray-800">
                   <p class="text-sm text-gray-400 leading-relaxed">Fury Drive is being developed by Flying Anvil Studios, a small independent studio led by two primary developers, Draven Doom and Julian, with additional support from contract contributors.</p>
-                </div>
-              </div>
-              <div class="mt-8">
-                <h4 class="text-blue-400 font-mono text-sm mb-4">>> PROJECT_OVERVIEW</h4>
-                <div class="grid md:grid-cols-3 gap-6">
-                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
-                    <span class="block text-gray-500 text-xs mb-2">THE_CHALLENGE</span>
-                    <p class="text-xs text-gray-400">There are many challanges that this project faces. Firstly we are shooting for around 500 Enemies spawned with high fidelity graphics rendering. Secondly we wants lots of projects... I mean lots, thousands.</p>
-                  </div>
-                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
-                    <span class="block text-gray-500 text-xs mb-2">THE_SOLUTION</span>
-                    <p class="text-xs text-gray-400">Use an ECS framework recently provided by UE5.7, we made our own processors that operate on entities in chunks for movement, avoidance, visual instancing, updating animation states and much more.</p>
-                  </div>
-                  <div class="bg-black/40 p-4 rounded border border-gray-800 h-32">
-                    <span class="block text-gray-500 text-xs mb-2">KEY_LEARNINGS</span>
-                    <p class="text-xs text-gray-400">Better design principles for designing systems, also writing maintainable readable code has improved drastically, and mostly, a lot of about optimization, making each processor hotloop efficient. </p>
-                  </div>
                 </div>
               </div>
             </div>
@@ -617,8 +701,7 @@
           document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
           return;
         }
-        const details = document.getElementById(id + '-details');
-        if (details) details.classList.remove('hidden');
+        setDetailsOpen(id, true);
         const target = document.getElementById(id + '-card') || document.getElementById('projects');
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
@@ -715,22 +798,27 @@
 
       setTimeout(typeCommand, 1000);
 
-      function toggleDetails(id) {
-        console.log('Toggling details for:', id);
+      // Opens or closes a project's details and joins the panel to its card
+      function setDetailsOpen(id, open) {
         const details = document.getElementById(id + '-details');
-        if (!details) {
-          console.error('Element not found:', id + '-details');
-          return;
+        const card = document.getElementById(id + '-card');
+        if (!details) return;
+        details.classList.toggle('hidden', !open);
+        if (!card) return;
+        card.classList.toggle('is-open', open);
+        const button = card.querySelector('button');
+        if (button) {
+          button.textContent = open ? 'Collapse' : 'Expand';
+          button.setAttribute('aria-expanded', open);
         }
-        
-        if (details.classList.contains('hidden')) {
-          details.classList.remove('hidden');
-          setTimeout(() => {
-            details.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }, 50);
-        } else {
-          details.classList.add('hidden');
-        }
+      }
+
+      function toggleDetails(id) {
+        const details = document.getElementById(id + '-details');
+        if (!details) return;
+        const open = details.classList.contains('hidden');
+        setDetailsOpen(id, open);
+        if (open) document.getElementById(id + '-card').scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     </script>
   </body>
