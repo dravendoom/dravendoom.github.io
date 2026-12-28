@@ -86,8 +86,7 @@
             <!-- Fury Drive -->
             <div id="fury-drive-card" class="featured-card group relative flex flex-col md:flex-row gap-8 items-stretch bg-gray-900/50 rounded-xl overflow-hidden border border-gray-800 hover:border-blue-500/50 transition-all duration-300 mb-8 md:h-[350px]">
               <div class="w-full md:w-1/2 aspect-video md:h-full overflow-hidden">
-                <!-- Swap in a Fury Drive image here -->
-                <img src="public/image/image-placeholder.png" alt="Fury Drive" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="public/image/FuryDriveCard.webp" alt="Fury Drive: a spiked buggy drifts through the desert while firing on a horde" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
               </div>
               <div class="w-full md:w-1/2 p-6 md:pr-12 flex flex-col justify-center">
                 <div class="flex items-center gap-2 mb-4">
@@ -114,7 +113,7 @@
 
                   <div class="w-full h-full flex items-center justify-center text-gray-500 font-mono">
                     <video class="pointer-events-none w-full h-full object-cover" autoplay muted loop playsinline>
-                      <source src="public/image/FLY!.mp4" type="video/mp4">
+                      <source src="public/videos/FuryDriveGameplay.mp4" type="video/mp4">
                     </video>
                   </div>
                 </div>
@@ -157,26 +156,31 @@
                   </div>
                 </div>
               </div>
-              <!-- To add a clip, replace a clip-slot div with:
-                   <video class="w-full rounded-lg border border-gray-700" controls muted playsinline src="public/videos/NAME.mp4"></video> -->
               <div class="mt-8">
                 <h4 class="text-blue-400 font-mono text-sm mb-4">>> GAMEPLAY_CLIPS</h4>
                 <div class="grid md:grid-cols-3 gap-6">
                   <div>
-                    <div class="clip-slot">CLIP COMING SOON</div>
+                    <video class="w-full rounded-lg border border-gray-700" controls muted loop playsinline preload="none" poster="public/image/FuryDriveSwarm.webp" src="public/videos/FuryDriveSwarm.mp4"></video>
                     <span class="block text-gray-500 text-xs mt-2">THE_SWARM</span>
-                    <p class="text-xs text-gray-400">Hundreds of enemies closing in at once.</p>
+                    <p class="text-xs text-gray-400">Hordes closing in from every side.</p>
                   </div>
                   <div>
-                    <div class="clip-slot">CLIP COMING SOON</div>
+                    <video class="w-full rounded-lg border border-gray-700" controls muted loop playsinline preload="none" poster="public/image/FuryDriveWeapons.webp" src="public/videos/FuryDriveWeapons.mp4"></video>
                     <span class="block text-gray-500 text-xs mt-2">WEAPON_MODS</span>
-                    <p class="text-xs text-gray-400">One weapon, before and after modification.</p>
+                    <p class="text-xs text-gray-400">From single shots to a wall of projectiles, one upgrade at a time.</p>
                   </div>
                   <div>
-                    <div class="clip-slot">CLIP COMING SOON</div>
+                    <video class="w-full rounded-lg border border-gray-700" controls muted loop playsinline preload="none" poster="public/image/FuryDriveDriving.webp" src="public/videos/FuryDriveDriving.mp4"></video>
                     <span class="block text-gray-500 text-xs mt-2">DRIFT_AND_LOOT</span>
-                    <p class="text-xs text-gray-400">Driving, drifting and scavenging between fights.</p>
+                    <p class="text-xs text-gray-400">Drifting, smashing and scavenging across the wasteland.</p>
                   </div>
+                </div>
+              </div>
+              <div class="mt-8">
+                <h4 class="text-blue-400 font-mono text-sm mb-4">>> SCREENSHOTS</h4>
+                <div class="grid md:grid-cols-2 gap-6">
+                  <img loading="lazy" src="public/image/FuryDriveGarage.webp" alt="Fury Drive title screen with a spiked buggy parked in the garage" class="w-full h-auto rounded-lg border border-gray-700">
+                  <img loading="lazy" src="public/image/FuryDriveLevelUp.webp" alt="Level up screen offering a choice of three upgrades" class="w-full h-auto rounded-lg border border-gray-700">
                 </div>
               </div>
               <div class="mt-8">
